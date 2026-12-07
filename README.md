@@ -9,7 +9,7 @@ Olá! Eu sou Gabriel Melo.
 - 🎓 Cursando Análise de Desenvolvimento de Sistemas
 - 💻 Focado em Desenvolvimento Front-End
 - 🎨 Familiaridade com UI/UX e Figma
-- 📚 Aprimorando habilidades por meio de projetos práticos
+- 📚 Melhorando habilidades por meio de projetos práticos
 
 <p>
   Desenvolvedor Front-End em formação, com interesse em desenvolvimento web, UI/UX e design de interfaces. Busco aprimorar minhas habilidades por meio de projetos práticos, criando soluções modernas e focadas na experiência do usuário.
