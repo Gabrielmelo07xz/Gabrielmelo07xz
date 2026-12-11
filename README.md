@@ -33,12 +33,6 @@ Olá! Eu sou Gabriel Melo.
   <img src="https://skillicons.dev/icons?i=figma" />
 </p>
 
-### Atualmente Aprendendo
-<p>
-  <img src="https://skillicons.dev/icons?i=react" />
-</p>
-
-
 ### Ferramentas
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
