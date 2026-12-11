@@ -25,9 +25,7 @@ Olá! Eu sou Gabriel Melo.
 
 ### Backend & Banco de Dados
 <p>
-    <img src="https://vercel.app" />
-   <img src="https://skillicons.dev" />
-  <img src="https://jsdelivr.net" width="48" height="48" />
+  <img src="https://vercel.app" />
 </p>
 
 ### UI/UX & Design
