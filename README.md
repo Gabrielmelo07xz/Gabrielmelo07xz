@@ -31,7 +31,6 @@ Olá! Eu sou Gabriel Melo.
 ### UI/UX & Design
 <p>
   <img src="https://skillicons.dev/icons?i=figma" />
-    <img src="https://skillicons.dev/icons?i=canva" />
 </p>
 
 ### Atualmente Aprendendo
