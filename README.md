@@ -1,7 +1,7 @@
 Olá! Eu sou Gabriel Melo.
 =========================================================================================================================================
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?weight=900&size=30&color=FFFFFF&pause=500&width=450&lines=🚀DevFront-Endemformaçãp;🎨Design UI/UX)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?weight=900&size=30&color=FFFFFF&pause=500&width=450&lines=🚀DevFront-Endemformaçãp;🎨DesignUI/UX)](https://git.io/typing-svg)
 -------------------------------------
 
 ## 👨‍💻 Sobre Mim
