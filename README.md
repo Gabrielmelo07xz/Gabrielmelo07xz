@@ -25,7 +25,9 @@ Olá! Eu sou Gabriel Melo.
 
 ### Backend & Banco de Dados
 <p>
-   <img src="https://skillicons.dev/icons?i=python,sqlite,mysql,maria" />
+   <img src="https://skillicons.dev/icons?i=python,sqlite,mysql" />
+   <img src="https://skillicons.dev" />
+  <img src="https://jsdelivr.net" width="48" height="48" />
 </p>
 
 ### UI/UX & Design
