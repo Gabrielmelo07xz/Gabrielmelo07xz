@@ -35,7 +35,7 @@ Olá! Eu sou Gabriel Melo.
 
 ### Ferramentas
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode" />
 </p>
 
 ---
